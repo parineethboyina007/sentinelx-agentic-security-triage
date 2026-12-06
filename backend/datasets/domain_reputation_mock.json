@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": "mock_provider_synthetic",
+    "warning": "Mock reputation provider. Values are fabricated for demonstration; they are NOT from a real reputation service."
+  },
+  "domains": {
+    "microsoft.com": {"reputation": "good", "age_days": 11000, "category": "technology"},
+    "google.com": {"reputation": "good", "age_days": 10000, "category": "technology"},
+    "paypal.com": {"reputation": "good", "age_days": 9000, "category": "finance"},
+    "amazon.com": {"reputation": "good", "age_days": 11000, "category": "retail"},
+    "github.com": {"reputation": "good", "age_days": 6000, "category": "technology"},
+    "linkedin.com": {"reputation": "good", "age_days": 8000, "category": "social"},
+    "docusign.com": {"reputation": "good", "age_days": 7000, "category": "business"},
+    "slack.com": {"reputation": "good", "age_days": 4000, "category": "business"},
+    "zoom.us": {"reputation": "good", "age_days": 5000, "category": "business"},
+    "acme-corp.com": {"reputation": "good", "age_days": 4500, "category": "business"},
+    "newsletter-updates.com": {"reputation": "neutral", "age_days": 1800, "category": "marketing"},
+    "paypa1-secure-login.top": {"reputation": "bad", "age_days": 3, "category": "phishing"},
+    "micr0soft-office365-verify.xyz": {"reputation": "bad", "age_days": 5, "category": "phishing"},
+    "invoice-portal-secure.xyz": {"reputation": "bad", "age_days": 9, "category": "malware"},
+    "acme-payroll-update.work": {"reputation": "bad", "age_days": 2, "category": "phishing"}
+  }
+}

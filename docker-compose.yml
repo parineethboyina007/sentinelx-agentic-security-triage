@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./backend
+    env_file: [.env]           # ANTHROPIC_API_KEY lives only here / in your shell, never in the frontend
+    environment:
+      SENTINELX_CORS_ORIGINS: http://localhost:8080
+    volumes: [sentinelx-data:/data]
+    ports: ["8000:8000"]
+  frontend:
+    build: ./frontend
+    depends_on: [backend]
+    ports: ["8080:80"]
+volumes:
+  sentinelx-data:

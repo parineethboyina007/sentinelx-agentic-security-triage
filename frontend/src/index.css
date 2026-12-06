@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+.card { @apply rounded-lg border border-ink-700 bg-ink-800/80 shadow-sm; }
+.label { @apply text-[11px] font-medium uppercase tracking-wider text-slate-400; }
+.input { @apply w-full rounded-md border border-ink-600 bg-ink-900 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-accent focus:outline-none; }
+.btn { @apply inline-flex items-center gap-2 rounded-md bg-accent px-3.5 py-2 text-sm font-medium text-ink-950 hover:bg-accent/90 disabled:opacity-50; }
+.btn-ghost { @apply inline-flex items-center gap-2 rounded-md border border-ink-600 px-3 py-1.5 text-sm text-slate-300 hover:bg-ink-700; }

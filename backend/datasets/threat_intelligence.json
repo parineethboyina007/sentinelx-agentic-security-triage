@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "provenance": "local_synthetic",
+    "warning": "ALL entries are invented for demonstration. They are NOT real-world threat intelligence. IPs use RFC 5737 documentation ranges.",
+    "version": "1.0"
+  },
+  "indicators": [
+    {"indicator": "paypa1-secure-login.top", "type": "domain", "category": "credential_phishing", "description": "Synthetic: PayPal lookalike credential harvester"},
+    {"indicator": "micr0soft-office365-verify.xyz", "type": "domain", "category": "credential_phishing", "description": "Synthetic: Microsoft 365 login lookalike"},
+    {"indicator": "secure-docusign-review.click", "type": "domain", "category": "credential_phishing", "description": "Synthetic: DocuSign lure domain"},
+    {"indicator": "acme-payroll-update.work", "type": "domain", "category": "bec_infrastructure", "description": "Synthetic: payroll diversion BEC domain"},
+    {"indicator": "dhl-parcel-redelivery.top", "type": "domain", "category": "smishing_phishing", "description": "Synthetic: parcel redelivery lure"},
+    {"indicator": "bank-verify-account.icu", "type": "domain", "category": "credential_phishing", "description": "Synthetic: generic bank verification lure"},
+    {"indicator": "invoice-portal-secure.xyz", "type": "domain", "category": "malware_delivery", "description": "Synthetic: invoice-themed malware dropper host"},
+    {"indicator": "files-share-download.top", "type": "domain", "category": "malware_delivery", "description": "Synthetic: file-share lure hosting payloads"},
+    {"indicator": "203.0.113.45", "type": "ip", "category": "phishing_infrastructure", "description": "Synthetic: hosts phishing kits (documentation range)"},
+    {"indicator": "203.0.113.77", "type": "ip", "category": "malware_c2", "description": "Synthetic: command-and-control server (documentation range)"},
+    {"indicator": "198.51.100.23", "type": "ip", "category": "phishing_infrastructure", "description": "Synthetic: redirector (documentation range)"},
+    {"indicator": "http://paypa1-secure-login.top/signin/verify", "type": "url", "category": "credential_phishing", "description": "Synthetic: known harvesting URL"},
+    {"indicator": "http://203.0.113.45/o365/login.php", "type": "url", "category": "credential_phishing", "description": "Synthetic: IP-hosted login page"},
+    {"indicator": "https://invoice-portal-secure.xyz/download/invoice_8841.zip", "type": "url", "category": "malware_delivery", "description": "Synthetic: zipped payload URL"},
+    {"indicator": "7b2c1a0e5d3f4a6b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d", "type": "hash", "category": "malware", "description": "Synthetic: fake macro-dropper sample hash"},
+    {"indicator": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90", "type": "hash", "category": "malware", "description": "Synthetic: fake loader executable hash"},
+    {"indicator": "c0ffee00c0ffee00c0ffee00c0ffee00c0ffee00c0ffee00c0ffee00c0ffee00", "type": "hash", "category": "malware", "description": "Synthetic: fake HTML smuggling attachment hash"}
+  ]
+}
